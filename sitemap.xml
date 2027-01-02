@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mdt832325-commits.github.io/with-time-website/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -836,6 +836,24 @@
   <url>
     <loc>https://mdt832325-commits.github.io/with-time-website/stories/quadrantid-meteor-shower-january-3-4-2027.html</loc>
     <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mdt832325-commits.github.io/with-time-website/stories/why-does-uranus-spin-on-its-side.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mdt832325-commits.github.io/with-time-website/stories/how-long-to-drive-to-the-moon.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mdt832325-commits.github.io/with-time-website/stories/starship-flight-17-florida-launch-pad-39a.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
